@@ -44,6 +44,14 @@ The Product entity demonstrates different Hibernate ID generation strategies:
 - **Update**: Modify price and quantity
 - **Delete**: Remove discontinued products
 
+## HQL Queries Implemented
+
+- **Sorting**: By price (ASC/DESC), by quantity
+- **Pagination**: First 3, Next 3 products
+- **Aggregates**: COUNT, MIN, MAX, GROUP BY
+- **Filtering**: WHERE with price range
+- **Pattern Matching**: LIKE (starts with, ends with, contains, length)
+
 ## Database Setup
 
 ```sql
@@ -56,4 +64,5 @@ Update `hibernate.cfg.xml` with your MySQL credentials.
 
 ```bash
 mvn clean compile exec:java -Dexec.mainClass="com.crud.Main"
+mvn clean compile exec:java -Dexec.mainClass="com.crud.HQLQueries"
 ```
